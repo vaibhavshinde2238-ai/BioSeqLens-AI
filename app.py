@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
- from advanced_analysis import (
+from advanced_analysis import (
     transcribe_dna,
     reverse_complement,
     translate_dna,
