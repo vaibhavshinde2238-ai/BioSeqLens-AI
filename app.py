@@ -8,7 +8,7 @@ from advanced_analysis import (
     detect_orfs
 )
 
-from modules.validation import parse_input, validate_dna
+from validation import parse_input, validate_dna
 from modules.gc_analysis import analyze_composition
 
 st.set_page_config(page_title="BioSeqLens AI", page_icon="🧬", layout="wide")
